@@ -6,7 +6,7 @@ from langchain.messages import HumanMessage, AIMessage, SystemMessage
 import os
 load_dotenv()
 llm = ChatGroq(
-    model="llama-3:8b",
+    model="llama-3.3-70b-versatile",
     api_key=os.environ["GROQ_API_KEY"],
     temperature=0.7,
 )
